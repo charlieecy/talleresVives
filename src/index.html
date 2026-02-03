@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es" data-theme="talleresVives">
+
+<head>
+  <meta charset="utf-8">
+  <title>Talleres Vives - Factura</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+  <!-- Tailwind CSS and DaisyUI via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Custom Tailwind Theme Configuration
+    tailwind.config = {
+      daisyui: {
+        themes: [
+          {
+            talleresVives: {
+              "primary": "#f0ad4e",
+              "primary-content": "#000000",
+              "secondary": "#ec971f",
+              "accent": "#f0ad4e",
+              "neutral": "#343a40",
+              "base-100": "#212529",
+              "base-200": "#343a40",
+              "base-300": "#495057",
+              "base-content": "#f8f9fa",
+              "info": "#3abff8",
+              "success": "#36d399",
+              "warning": "#fbbd23",
+              "error": "#f87272",
+            },
+          },
+        ],
+      },
+    }
+  </script>
+</head>
+
+<body>
+  <app-root></app-root>
+</body>
+
+</html>
